@@ -1,0 +1,48 @@
+<svg width="100%" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three Core Engineering Pillars: Orchestrate, Remember, Ship">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b172a"/>
+      <stop offset="100%" stop-color="#060d18"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Orchestrate -->
+  <g transform="translate(8, 10)">
+    <rect width="380" height="190" rx="16" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect x="1" y="1" width="378" height="4" rx="2" fill="url(#accentCyan)"/>
+    <text x="26" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#38bdf8">01 / ORCHESTRATE</text>
+    <text x="26" y="74" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#f0f9ff">Multi-Agent Graphs</text>
+    <text x="26" y="106" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Specialized agents that debate,</text>
+    <text x="26" y="127" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">verify, and converge on real calls.</text>
+    <rect x="26" y="148" width="232" height="24" rx="6" fill="#0f253d" stroke="#1e3a5f"/>
+    <text x="36" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#7dd3fc">ARGUS • FUSION • Lirox</text>
+  </g>
+
+  <!-- Card 2: Remember -->
+  <g transform="translate(410, 10)">
+    <rect width="380" height="190" rx="16" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect x="1" y="1" width="378" height="4" rx="2" fill="url(#accentCyan)"/>
+    <text x="26" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9">02 / REMEMBER</text>
+    <text x="26" y="74" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#f0f9ff">Living Memory OS</text>
+    <text x="26" y="106" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Persistent facts, preferences, and</text>
+    <text x="26" y="127" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">organizational decision lineages.</text>
+    <rect x="26" y="148" width="248" height="24" rx="6" fill="#0f253d" stroke="#1e3a5f"/>
+    <text x="36" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#a5f3fc">KAIROS • MIND • ContextIQ</text>
+  </g>
+
+  <!-- Card 3: Ship -->
+  <g transform="translate(812, 10)">
+    <rect width="380" height="190" rx="16" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect x="1" y="1" width="378" height="4" rx="2" fill="url(#accentCyan)"/>
+    <text x="26" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#a5b4fc">03 / SHIP</text>
+    <text x="26" y="74" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#f0f9ff">Hardened Full-Stack</text>
+    <text x="26" y="106" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Streaming backends, typed UIs,</text>
+    <text x="26" y="127" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">sandboxed tools, verified live.</text>
+    <rect x="26" y="148" width="252" height="24" rx="6" fill="#0f253d" stroke="#1e3a5f"/>
+    <text x="36" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#c7d2fe">FastAPI • Next.js • Docker</text>
+  </g>
+</svg>

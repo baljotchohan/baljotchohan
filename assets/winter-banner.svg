@@ -1,0 +1,175 @@
+<svg width="100%" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Baljot Chohan — Winter Edition Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="48%" stop-color="#0b182e"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <radialGradient id="aurora1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 60) rotate(22) scale(460 190)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#050a14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 80) rotate(-18) scale(440 200)">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050a14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="ridge1" x1="0" y1="220" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132c47" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#07111f" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="ridge2" x1="0" y1="245" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b3b5c" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="frostBorder" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="20"/>
+    </clipPath>
+    <style>
+      .snow-a { animation: fallA 9s linear infinite; }
+      .snow-b { animation: fallB 12s linear infinite; }
+      .snow-c { animation: fallC 15s linear infinite; }
+      .aurora-pulse { animation: pulseAurora 7s ease-in-out infinite alternate; }
+      @keyframes fallA {
+        0% { transform: translateY(-20px) translateX(0px); opacity: 0; }
+        15% { opacity: 0.75; }
+        85% { opacity: 0.65; }
+        100% { transform: translateY(330px) translateX(18px); opacity: 0; }
+      }
+      @keyframes fallB {
+        0% { transform: translateY(-30px) translateX(0px); opacity: 0; }
+        20% { opacity: 0.55; }
+        80% { opacity: 0.45; }
+        100% { transform: translateY(340px) translateX(-16px); opacity: 0; }
+      }
+      @keyframes fallC {
+        0% { transform: translateY(-15px) translateX(0px); opacity: 0; }
+        15% { opacity: 0.4; }
+        85% { opacity: 0.35; }
+        100% { transform: translateY(330px) translateX(10px); opacity: 0; }
+      }
+      @keyframes pulseAurora {
+        0% { opacity: 0.75; }
+        100% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Night Sky -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Coordinate Grid -->
+    <g stroke="#38bdf8" stroke-opacity="0.045" stroke-width="1">
+      <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+      <path d="M150 0 V320 M300 0 V320 M450 0 V320 M600 0 V320 M750 0 V320 M900 0 V320 M1050 0 V320"/>
+    </g>
+
+    <!-- Aurora Glows -->
+    <g class="aurora-pulse">
+      <rect width="1200" height="320" fill="url(#aurora1)"/>
+      <rect width="1200" height="320" fill="url(#aurora2)"/>
+      <path d="M-40 120 Q 260 25 560 95 T 1240 60" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="2.5" fill="none"/>
+      <path d="M-40 148 Q 310 55 640 122 T 1240 92" stroke="#a5f3fc" stroke-opacity="0.10" stroke-width="1.5" fill="none"/>
+    </g>
+
+    <!-- Stars -->
+    <g fill="#e0f2fe">
+      <circle cx="95" cy="48" r="1.4" opacity="0.65"/>
+      <circle cx="215" cy="34" r="1.1" opacity="0.45"/>
+      <circle cx="388" cy="52" r="1.5" opacity="0.6"/>
+      <circle cx="520" cy="28" r="1.1" opacity="0.4"/>
+      <circle cx="710" cy="44" r="1.4" opacity="0.55"/>
+      <circle cx="860" cy="32" r="1.2" opacity="0.5"/>
+      <circle cx="1010" cy="56" r="1.6" opacity="0.65"/>
+      <circle cx="1125" cy="38" r="1.2" opacity="0.45"/>
+    </g>
+
+    <!-- Distant Glacial Mountain Ridges -->
+    <path d="M0 258 L145 208 L290 246 L455 196 L620 242 L795 192 L960 238 L1105 204 L1200 232 L1200 320 L0 320 Z" fill="url(#ridge1)"/>
+    <path d="M0 280 L190 236 L360 272 L530 226 L710 268 L885 224 L1060 264 L1200 244 L1200 320 L0 320 Z" fill="url(#ridge2)"/>
+    <path d="M0 280 L190 236 L360 272 L530 226 L710 268 L885 224 L1060 264 L1200 244" stroke="#7dd3fc" stroke-opacity="0.24" stroke-width="1.2" fill="none"/>
+
+    <!-- Falling Snow Particles -->
+    <g class="snow-a" fill="#f0f9ff">
+      <circle cx="120" cy="10" r="2.2"/>
+      <circle cx="340" cy="35" r="1.8"/>
+      <circle cx="590" cy="18" r="2.4"/>
+      <circle cx="830" cy="40" r="2.0"/>
+      <circle cx="1070" cy="12" r="2.2"/>
+    </g>
+    <g class="snow-b" fill="#bae6fd">
+      <circle cx="230" cy="25" r="1.6"/>
+      <circle cx="470" cy="8" r="2.0"/>
+      <circle cx="720" cy="30" r="1.5"/>
+      <circle cx="955" cy="16" r="1.9"/>
+      <circle cx="1140" cy="28" r="1.6"/>
+    </g>
+    <g class="snow-c" fill="#e0f2fe">
+      <circle cx="70" cy="20" r="1.3"/>
+      <circle cx="410" cy="32" r="1.4"/>
+      <circle cx="655" cy="14" r="1.6"/>
+      <circle cx="895" cy="36" r="1.3"/>
+      <circle cx="1020" cy="22" r="1.5"/>
+    </g>
+
+    <!-- Decorative Frost Emblem on Right -->
+    <g transform="translate(1035, 118)" opacity="0.22" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round">
+      <circle cx="0" cy="0" r="46" stroke-dasharray="4 6" fill="none"/>
+      <line x1="0" y1="-34" x2="0" y2="34"/>
+      <line x1="-29.4" y1="-17" x2="29.4" y2="17"/>
+      <line x1="-29.4" y1="17" x2="29.4" y2="-17"/>
+      <path d="M-7 -24 L0 -17 L7 -24 M-7 24 L0 17 L7 24" fill="none"/>
+      <path d="M-24 -6 L-15 -8.5 L-17.5 -17.5 M24 6 L15 8.5 L17.5 17.5" fill="none"/>
+      <path d="M-24 6 L-15 8.5 L-17.5 17.5 M24 -6 L15 -8.5 L17.5 -17.5" fill="none"/>
+      <circle cx="0" cy="0" r="5" fill="#7dd3fc" stroke="none"/>
+    </g>
+
+    <!-- Edition Pill -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="228" height="28" rx="14" fill="#0f2942" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <circle cx="16" cy="14" r="4" fill="#38bdf8"/>
+      <text x="29" y="18.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#bae6fd">WINTER EDITION • 2026</text>
+    </g>
+
+    <!-- Main Heading -->
+    <text x="64" y="138" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">Baljot Chohan</text>
+
+    <!-- Subtitle -->
+    <text x="66" y="176" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      Building autonomous AI systems that <tspan fill="#7dd3fc" font-weight="700">remember</tspan>, <tspan fill="#a5f3fc" font-weight="700">reason</tspan>, and <tspan fill="#e0f2fe" font-weight="700">ship</tspan>.
+    </text>
+
+    <!-- Context Chips -->
+    <g transform="translate(64, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="142" height="28" rx="8" fill="#091526" fill-opacity="0.85" stroke="#1e3a5f"/>
+      <text x="14" y="18" fill="#93c5fd">📍 Punjab, India</text>
+
+      <rect x="154" y="0" width="114" height="28" rx="8" fill="#091526" fill-opacity="0.85" stroke="#1e3a5f"/>
+      <text x="168" y="18" fill="#7dd3fc">⚡ LangGraph</text>
+
+      <rect x="280" y="0" width="102" height="28" rx="8" fill="#091526" fill-opacity="0.85" stroke="#1e3a5f"/>
+      <text x="294" y="18" fill="#67e8f9">🚀 FastAPI</text>
+
+      <rect x="394" y="0" width="98" height="28" rx="8" fill="#091526" fill-opacity="0.85" stroke="#1e3a5f"/>
+      <text x="408" y="18" fill="#e0f2fe">❄️ Next.js</text>
+
+      <rect x="504" y="0" width="116" height="28" rx="8" fill="#091526" fill-opacity="0.85" stroke="#1e3a5f"/>
+      <text x="518" y="18" fill="#a5b4fc">🛡️ Fail-Closed</text>
+    </g>
+  </g>
+
+  <!-- Outer Glacial Border -->
+  <rect x="2" y="2" width="1196" height="316" rx="20" stroke="url(#frostBorder)" stroke-width="1.5" fill="none"/>
+</svg>
